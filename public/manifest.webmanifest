@@ -1,0 +1,19 @@
+{
+  "name": "GLP-1 Apoio (DEMO)",
+  "short_name": "GLP-1 Apoio",
+  "description": "Protótipo de demonstração — app de apoio a terapêutica GLP-1. Dados fictícios.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141B4D",
+  "theme_color": "#141B4D",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
