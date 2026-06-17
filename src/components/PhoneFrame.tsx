@@ -1,12 +1,14 @@
 import type { ReactNode } from 'react';
+import { Logo } from './Logo';
 
 // Moldura de telemóvel (~390×844) para desktop. Em ecrãs pequenos, ocupa o ecrã todo.
 export function PhoneFrame({ children }: { children: ReactNode }) {
   return (
     <div className="flex min-h-screen w-full flex-col items-center justify-center p-0 sm:p-6">
-      {/* Legenda lateral só visível em desktop largo */}
+      {/* Legenda lateral só visível em desktop largo — apresenta a marca Tecnimede. */}
       <div className="pointer-events-none fixed left-8 top-1/2 hidden max-w-xs -translate-y-1/2 lg:block">
-        <p className="font-heading text-3xl font-bold leading-tight text-white">
+        <Logo size={44} variant="lockup" tone="white" tagline />
+        <p className="mt-6 font-extrabold text-3xl leading-tight text-white">
           GLP-1 Apoio
         </p>
         <p className="mt-2 text-sm leading-relaxed text-white/70">

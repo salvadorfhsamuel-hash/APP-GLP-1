@@ -34,7 +34,7 @@ export function Dashboard() {
         <h1 className="font-heading text-2xl font-bold text-navy">
           Como te sentes hoje?
         </h1>
-        <span className="pill mt-1 bg-gold-50 text-gold-600">
+        <span className="pill mt-1 bg-lavender-100 text-navy">
           Fase: {PHASE_LABELS[profile.phase]}
         </span>
       </div>

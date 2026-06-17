@@ -213,7 +213,7 @@ function TipsPanel({ type, onClose }: { type: SymptomType; onClose: () => void }
       >
         <div className="mb-2 flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <CheckCircle2 className="h-5 w-5 text-green-600" />
+            <CheckCircle2 className="h-5 w-5 text-fresh-600" />
             <h2 className="font-heading text-lg font-bold text-navy">
               Sintoma registado
             </h2>

@@ -1,12 +1,15 @@
 import { FlaskConical } from 'lucide-react';
+import { Logo } from './Logo';
 
-// Badge "DEMO · Dados fictícios" — persistente e visível em toda a app (guardrail 1.3).
+// Header de marca Tecnimede + chip "DEMO · Dados fictícios" persistente.
+// (Mantém o guardrail 1.3: badge DEMO sempre visível em toda a app.)
 export function DemoBadge() {
   return (
-    <div className="flex items-center justify-center gap-1.5 bg-navy px-3 py-1 text-center">
-      <FlaskConical className="h-3 w-3 text-gold" />
-      <span className="text-[11px] font-bold uppercase tracking-wide text-white">
-        DEMO · Dados fictícios
+    <div className="flex items-center justify-between gap-3 bg-white px-4 py-2 border-b border-navy-50">
+      <Logo size={26} variant="lockup" tone="navy" />
+      <span className="pill bg-navy text-white">
+        <FlaskConical className="h-3 w-3 text-gold" />
+        DEMO
       </span>
     </div>
   );

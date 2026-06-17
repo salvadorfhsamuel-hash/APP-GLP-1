@@ -3,6 +3,7 @@ import { ArrowRight, FlaskConical, ShieldCheck } from 'lucide-react';
 import { useStore } from '../store/AppStore';
 import { PHASE_FOR_MONTHS } from '../data/products';
 import { PHASE_LABELS } from '../data/content';
+import { Logo } from '../components/Logo';
 import type { TreatmentPhase } from '../data/types';
 
 // Ecrã de "login" PURAMENTE VISUAL + recolha de perfil fictício. Sem autenticação real.
@@ -28,10 +29,11 @@ export function Onboarding() {
 
   return (
     <div className="flex h-full flex-col bg-navy text-white">
-      <div className="flex items-center justify-center gap-1.5 bg-navy-900 px-3 py-1">
-        <FlaskConical className="h-3 w-3 text-gold" />
-        <span className="text-[11px] font-bold uppercase tracking-wide text-white">
-          DEMO · Dados fictícios
+      <div className="flex items-center justify-between bg-navy-900 px-4 py-2">
+        <Logo size={22} variant="lockup" tone="white" />
+        <span className="pill bg-white/10 text-white">
+          <FlaskConical className="h-3 w-3 text-gold" />
+          DEMO
         </span>
       </div>
 
@@ -39,8 +41,14 @@ export function Onboarding() {
         {step === 0 ? (
           <div className="flex flex-1 flex-col">
             <div className="flex flex-1 flex-col justify-center">
-              <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-gold">
-                <span className="font-heading text-2xl font-bold text-navy">G1</span>
+              <div className="mb-6 inline-flex items-center gap-3 rounded-2xl bg-white/10 px-3 py-2 backdrop-blur w-fit">
+                <Logo size={36} variant="mark" tone="white" />
+                <div className="leading-tight">
+                  <p className="text-[10px] uppercase tracking-tecnimede text-white/60">
+                    Tecnimede
+                  </p>
+                  <p className="font-extrabold text-white">GLP-1 Apoio</p>
+                </div>
               </div>
               <h1 className="font-heading text-3xl font-bold leading-tight">
                 O teu apoio na terapêutica GLP-1

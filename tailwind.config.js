@@ -4,7 +4,10 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Branding Tecnimede
+        // Branding Tecnimede — navy do logótipo como âncora,
+        // gold/amber para CTAs e uma palette de acentos suaves
+        // (lavanda · azul céu · verde fresco · magenta) inspirada
+        // nas Theme Colors do guia visual Tecnimede.
         navy: {
           DEFAULT: '#141B4D',
           50: '#EEF0F6',
@@ -13,16 +16,41 @@ export default {
           900: '#0E1338',
         },
         gold: {
-          DEFAULT: '#FFBD03',
-          50: '#FFF8E1',
-          100: '#FFEFB0',
-          600: '#E0A500',
+          DEFAULT: '#F5BC1F',
+          50: '#FFF6DC',
+          100: '#FFE9A8',
+          600: '#D9A300',
+        },
+        lavender: {
+          DEFAULT: '#A7A5D1',
+          50: '#F1F0F8',
+          100: '#E5E0EE',
+          200: '#D2CEE6',
+        },
+        sky: {
+          DEFAULT: '#2E83C2',
+          50: '#E8F2FA',
+          100: '#CFE3F4',
+          light: '#67B6E2',
+        },
+        fresh: {
+          DEFAULT: '#9FCD56',
+          50: '#F1F8E1',
+          600: '#6FA22A',
+        },
+        magenta: {
+          DEFAULT: '#C944A3',
+          50: '#FBEAF5',
         },
         cloud: '#F6F7FB',
       },
       fontFamily: {
-        heading: ['Bitter', 'Georgia', 'Cambria', 'serif'],
+        // Tipografia única Montserrat — diferenciação por peso.
+        heading: ['Montserrat', 'system-ui', 'Segoe UI', 'sans-serif'],
         body: ['Montserrat', 'system-ui', 'Segoe UI', 'sans-serif'],
+      },
+      letterSpacing: {
+        tecnimede: '0.08em',
       },
       boxShadow: {
         card: '0 1px 2px rgba(20,27,77,0.06), 0 4px 16px rgba(20,27,77,0.06)',

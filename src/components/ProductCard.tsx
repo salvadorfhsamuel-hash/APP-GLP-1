@@ -12,14 +12,14 @@ export function ProductCard({ rec }: { rec: Recommendation }) {
   return (
     <div className="card overflow-hidden">
       <div className="flex gap-3 p-4">
-        <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-gold-50 text-navy">
+        <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-lavender-100 text-navy">
           <Icon className="h-5 w-5" />
         </div>
         <div className="min-w-0 flex-1">
           <div className="flex items-center gap-2">
             <h3 className="font-heading text-base font-bold text-navy">{product.name}</h3>
             {inReview ? (
-              <span className="pill bg-navy-50 text-navy/70">em avaliação</span>
+              <span className="pill bg-lavender-50 text-navy/70">em avaliação</span>
             ) : (
               <span className="pill bg-gold-50 text-gold-600">{context}</span>
             )}

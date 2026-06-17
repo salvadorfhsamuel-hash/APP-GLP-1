@@ -40,8 +40,14 @@ partilhar por **link ou QR code**.
 
 ## Branding (Tecnimede)
 
-- Navy `#141B4D` · Dourado `#FFBD03` · Fundo branco / cinza muito claro.
-- Headings: Bitter. Corpo: Montserrat.
+- **Logótipo**: `public/tecnimede-logo.svg` — atualmente é uma **aproximação visual**
+  (octógono + "T" em navy). Para a versão final, substitui esse ficheiro pelo
+  **SVG oficial** da Tecnimede (mantém o nome `tecnimede-logo.svg`). O componente
+  `<Logo />` (em `src/components/Logo.tsx`) já consome esse caminho em toda a app.
+- **Paleta**: navy `#141B4D` (âncora — alinhado com o logótipo) · gold `#F5BC1F` (CTAs)
+  · lavanda · azul céu · verde fresco · magenta (acentos suaves, inspirados nas
+  *Theme Colors* do guia visual Tecnimede).
+- **Tipografia**: Montserrat única (400→800). A hierarquia faz-se por peso.
 
 ## Estrutura / navegação
 

@@ -6,7 +6,7 @@ import { BottomNav } from './BottomNav';
 export function AppShell() {
   return (
     <div className="flex h-full flex-col bg-cloud">
-      <div className="shrink-0 pt-2 sm:pt-6">
+      <div className="shrink-0 pt-0 sm:pt-6">
         <DemoBadge />
       </div>
       <main className="no-scrollbar flex-1 overflow-y-auto overscroll-contain pb-4">

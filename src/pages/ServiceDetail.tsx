@@ -37,7 +37,7 @@ export function ServiceDetail() {
         <div className="flex h-20 w-20 items-center justify-center rounded-3xl bg-navy text-gold">
           <Icon className="h-9 w-9" />
         </div>
-        <span className="pill mt-4 bg-gold-50 text-gold-600">em breve</span>
+        <span className="pill mt-4 bg-sky-50 text-sky">em breve</span>
         <h2 className="mt-3 font-heading text-2xl font-bold text-navy">
           {service.tagline}
         </h2>

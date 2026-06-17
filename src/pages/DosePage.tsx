@@ -58,9 +58,9 @@ export function DosePage() {
 
         {/* Registar toma */}
         {takenToday ? (
-          <Card className="flex items-center gap-3 border-green-200 bg-green-50">
-            <CheckCircle2 className="h-6 w-6 text-green-600" />
-            <p className="text-sm font-semibold text-green-800">
+          <Card className="flex items-center gap-3 border-fresh/30 bg-fresh-50">
+            <CheckCircle2 className="h-6 w-6 text-fresh-600" />
+            <p className="text-sm font-semibold text-fresh-600">
               Toma registada esta semana. Bom trabalho!
             </p>
           </Card>

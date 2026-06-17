@@ -24,7 +24,7 @@ export function More() {
               {state.dose.medication} · Fase {PHASE_LABELS[profile.phase]}
             </p>
           </div>
-          <span className="pill bg-gold-50 text-gold-600">Perfil fictício</span>
+          <span className="pill bg-lavender-50 text-navy/70">Perfil fictício</span>
         </Card>
 
         {/* Serviços do ecossistema — placeholders navegáveis */}
@@ -44,7 +44,7 @@ export function More() {
                       <p className="font-semibold text-navy">{s.name}</p>
                       <p className="truncate text-xs text-navy/55">{s.tagline}</p>
                     </div>
-                    <span className="pill bg-gold-50 text-gold-600">em breve</span>
+                    <span className="pill bg-sky-50 text-sky">em breve</span>
                   </Card>
                 </Link>
               );

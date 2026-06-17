@@ -1,0 +1,24 @@
+<!--
+  Aproximação visual do logótipo Tecnimede (octógono + "T" estilizado em navy).
+  ⚠ Para a versão final, substitui este ficheiro pelo SVG OFICIAL da Tecnimede
+  (mesmo caminho: /public/tecnimede-logo.svg). Mantém o nome do ficheiro.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <!-- Octógono -->
+  <path
+    d="M40 8 H88 L120 40 V88 L88 120 H40 L8 88 V40 Z"
+    stroke="#141B4D"
+    stroke-width="7"
+    stroke-linejoin="round"
+    fill="none"
+  />
+  <!-- "T" estilizado (traves horizontais + haste vertical + bandeira angular à direita) -->
+  <g fill="#141B4D">
+    <!-- Trave horizontal superior -->
+    <rect x="30" y="36" width="68" height="14" rx="1" />
+    <!-- Haste vertical -->
+    <rect x="55" y="50" width="18" height="44" rx="1" />
+    <!-- Bandeira angular (acento gráfico característico) -->
+    <path d="M73 58 L97 58 L83 76 L73 76 Z" />
+  </g>
+</svg>

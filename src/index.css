@@ -1,10 +1,9 @@
-@import '@fontsource/bitter/500.css';
-@import '@fontsource/bitter/600.css';
-@import '@fontsource/bitter/700.css';
+/* Tipografia única Montserrat — diferenciamos hierarquia por peso (400→800). */
 @import '@fontsource/montserrat/400.css';
 @import '@fontsource/montserrat/500.css';
 @import '@fontsource/montserrat/600.css';
 @import '@fontsource/montserrat/700.css';
+@import '@fontsource/montserrat/800.css';
 
 @tailwind base;
 @tailwind components;
@@ -25,7 +24,14 @@
   h2,
   h3,
   h4 {
-    @apply font-heading;
+    @apply font-heading tracking-tight;
+  }
+  /* Montserrat 700/800 com tracking apertado aproxima o look do logótipo Tecnimede. */
+  h1 {
+    font-weight: 800;
+  }
+  h2 {
+    font-weight: 700;
   }
 }
 
