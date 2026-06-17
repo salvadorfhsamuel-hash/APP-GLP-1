@@ -40,10 +40,14 @@ partilhar por **link ou QR code**.
 
 ## Branding (Tecnimede)
 
-- **Logótipo**: `public/tecnimede-logo.svg` — atualmente é uma **aproximação visual**
-  (octógono + "T" em navy). Para a versão final, substitui esse ficheiro pelo
-  **SVG oficial** da Tecnimede (mantém o nome `tecnimede-logo.svg`). O componente
-  `<Logo />` (em `src/components/Logo.tsx`) já consome esse caminho em toda a app.
+- **Logótipo**: SVG **oficial** da Tecnimede, em quatro variantes localizadas em `public/`:
+  - `tecnimede-logo.svg` · marca (octógono+T) em navy
+  - `tecnimede-logo-white.svg` · marca em branco (para fundos escuros)
+  - `tecnimede-lockup.svg` · lockup completo (marca + "TECNIMEDE / Consumer Healthcare") navy
+  - `tecnimede-lockup-white.svg` · lockup completo em branco
+
+  O componente `<Logo />` (em `src/components/Logo.tsx`) escolhe o ficheiro certo
+  via `variant` (`'mark' | 'lockup'`) × `tone` (`'navy' | 'white'`).
 - **Paleta**: navy `#141B4D` (âncora — alinhado com o logótipo) · gold `#F5BC1F` (CTAs)
   · lavanda · azul céu · verde fresco · magenta (acentos suaves, inspirados nas
   *Theme Colors* do guia visual Tecnimede).

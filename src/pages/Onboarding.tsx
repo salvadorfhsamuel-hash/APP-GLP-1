@@ -29,8 +29,8 @@ export function Onboarding() {
 
   return (
     <div className="flex h-full flex-col bg-navy text-white">
-      <div className="flex items-center justify-between bg-navy-900 px-4 py-2">
-        <Logo size={22} variant="lockup" tone="white" />
+      <div className="flex items-center justify-between bg-navy-900 px-4 py-2.5">
+        <Logo size={30} variant="lockup" tone="white" />
         <span className="pill bg-white/10 text-white">
           <FlaskConical className="h-3 w-3 text-gold" />
           DEMO

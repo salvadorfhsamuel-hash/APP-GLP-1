@@ -7,15 +7,17 @@ export function PhoneFrame({ children }: { children: ReactNode }) {
     <div className="flex min-h-screen w-full flex-col items-center justify-center p-0 sm:p-6">
       {/* Legenda lateral só visível em desktop largo — apresenta a marca Tecnimede. */}
       <div className="pointer-events-none fixed left-8 top-1/2 hidden max-w-xs -translate-y-1/2 lg:block">
-        <Logo size={44} variant="lockup" tone="white" tagline />
-        <p className="mt-6 font-extrabold text-3xl leading-tight text-white">
+        <Logo size={56} variant="lockup" tone="white" />
+        <p className="mt-8 font-extrabold text-3xl leading-tight text-white">
           GLP-1 Apoio
         </p>
         <p className="mt-2 text-sm leading-relaxed text-white/70">
           Protótipo de demonstração do ecossistema de apoio a doentes em terapêutica
           com agonistas GLP-1. Todos os dados são fictícios.
         </p>
-        <p className="mt-4 text-xs text-white/40">Tecnimede · Demo navegável</p>
+        <p className="mt-4 text-xs uppercase tracking-tecnimede text-white/40">
+          Demo navegável
+        </p>
       </div>
 
       <div className="relative h-[100dvh] w-full sm:h-[844px] sm:w-[390px]">

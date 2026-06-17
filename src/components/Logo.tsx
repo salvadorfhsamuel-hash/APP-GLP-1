@@ -1,55 +1,36 @@
-// Componente Tecnimede — marca (octógono+T) + opcional wordmark.
-// O SVG real vive em /public/tecnimede-logo.svg (substituível pelo oficial).
+// Componente Tecnimede — consome o SVG OFICIAL em /public.
+// Quatro ficheiros disponíveis: marca/lockup × navy/branco.
 
 interface LogoProps {
+  /** Altura em px (a largura ajusta automaticamente). */
   size?: number;
-  variant?: 'mark' | 'lockup'; // só marca | marca + wordmark Tecnimede
+  /** "mark" = só octógono+T (quadrada); "lockup" = marca + TECNIMEDE + Consumer Healthcare (horizontal). */
+  variant?: 'mark' | 'lockup';
+  /** Cor sólida da marca. */
   tone?: 'navy' | 'white';
-  tagline?: boolean; // mostrar "Consumer Healthcare" no lockup
   className?: string;
 }
+
+const SOURCES: Record<`${'mark' | 'lockup'}-${'navy' | 'white'}`, string> = {
+  'mark-navy': './tecnimede-logo.svg',
+  'mark-white': './tecnimede-logo-white.svg',
+  'lockup-navy': './tecnimede-lockup.svg',
+  'lockup-white': './tecnimede-lockup-white.svg',
+};
 
 export function Logo({
   size = 32,
   variant = 'mark',
   tone = 'navy',
-  tagline = false,
   className = '',
 }: LogoProps) {
-  // Em fundo escuro, invertemos o SVG via filtro para aparecer a branco
-  // sem precisar de uma segunda versão do ficheiro.
-  const markFilter =
-    tone === 'white' ? 'brightness(0) invert(1)' : undefined;
-  const textColor = tone === 'white' ? 'text-white' : 'text-navy';
-
+  const src = SOURCES[`${variant}-${tone}`];
   return (
-    <div className={`flex items-center gap-2.5 ${className}`}>
-      <img
-        src="./tecnimede-logo.svg"
-        alt="Tecnimede"
-        width={size}
-        height={size}
-        style={{ filter: markFilter }}
-        className="shrink-0"
-      />
-      {variant === 'lockup' && (
-        <div className={`flex flex-col leading-tight ${textColor}`}>
-          <span
-            className="font-extrabold tracking-tecnimede"
-            style={{ fontSize: size * 0.55 }}
-          >
-            TECNIMEDE
-          </span>
-          {tagline && (
-            <span
-              className="font-medium opacity-80"
-              style={{ fontSize: size * 0.3 }}
-            >
-              Consumer Healthcare
-            </span>
-          )}
-        </div>
-      )}
-    </div>
+    <img
+      src={src}
+      alt="Tecnimede"
+      style={{ height: size, width: 'auto' }}
+      className={`block shrink-0 ${className}`}
+    />
   );
 }
