@@ -7,7 +7,7 @@ export function PhoneFrame({ children }: { children: ReactNode }) {
     <div className="flex min-h-screen w-full flex-col items-center justify-center p-0 sm:p-6">
       {/* Legenda lateral só visível em desktop largo — apresenta a marca Tecnimede. */}
       <div className="pointer-events-none fixed left-8 top-1/2 hidden max-w-xs -translate-y-1/2 lg:block">
-        <Logo size={56} variant="lockup" tone="white" />
+        <Logo size={68} variant="lockup" tone="white" />
         <p className="mt-8 font-extrabold text-3xl leading-tight text-white">
           GLP-1 Apoio
         </p>
