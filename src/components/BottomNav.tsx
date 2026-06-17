@@ -11,7 +11,7 @@ const TABS = [
 
 export function BottomNav() {
   return (
-    <nav className="shrink-0 border-t border-navy-50 bg-white/95 backdrop-blur">
+    <nav className="shrink-0 border-t border-navy-50 bg-white/95 backdrop-blur pb-[env(safe-area-inset-bottom)]">
       <div className="flex items-stretch justify-around px-1 pb-1 pt-1">
         {TABS.map(({ to, label, icon: Icon, end }) => (
           <NavLink
